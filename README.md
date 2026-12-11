@@ -4,9 +4,10 @@
 
 ## 开始使用
 
-1. 下载或克隆本仓库，把文件放在同一个目录里。
-2. 用浏览器打开 `index.html`。无需安装依赖或登录。
-3. 点「记一笔」，填写金额、分类和账户后保存。想先体验功能，可以切换到「示例账本」。
+1. 在仓库首页点绿色的「Code」→「Download ZIP」，也可以直接[下载青禾账本 ZIP](https://github.com/zhangxiaonan098/pocket-ledger/archive/refs/heads/main.zip)。
+2. 解压整个 ZIP，打开解压后的 `pocket-ledger-main` 文件夹。
+3. 双击文件夹里的 `index.html`。在 Windows 上，也可以在 Edge 或 Chrome 里按 `Ctrl+O`，然后选择这个文件。浏览器会打开账本页面，无需安装或登录。
+4. 点「记一笔」，填写金额、分类和账户后保存。想先体验功能，可以切换到「示例账本」。
 
 ## 保存和备份
 
